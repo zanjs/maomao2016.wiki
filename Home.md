@@ -1,5 +1,4 @@
-Welcome to the maomao2016 wiki!
-    {
+```    {
         "MappingKey": "恬恬西瓜",
         "UserName": "恬恬西瓜",
         "UserPwd": "apily7q8w9epanli"
@@ -148,3 +147,4 @@ Welcome to the maomao2016 wiki!
         "UserPwd": "apily1q2w3epanli"
     }
 ]
+```
